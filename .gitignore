@@ -1,0 +1,12 @@
+node_modules/
+dist/
+shots/
+*.zip
+accfin-ai-source.txt
+.DS_Store
+npm-debug.log*
+
+# local database, uploads and secrets
+server/data/
+.env
+.env.local
